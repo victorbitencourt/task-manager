@@ -2,12 +2,12 @@ import { initializeApp } from "firebase/app";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyB684NZbGRYs6gcu9DACudImhBpMydNsRw",
-  authDomain: "projeto-tarefas-3674b.firebaseapp.com",
-  projectId: "projeto-tarefas-3674b",
-  storageBucket: "projeto-tarefas-3674b.firebasestorage.app",
-  messagingSenderId: "323268828662",
-  appId: "1:323268828662:web:80d74dcd5e64701c943bd7",
+  apiKey: process.env.NEXT_PUBLIC_API_KEY,
+  authDomain: process.env.NEXT_PUBLIC_AUTH_DOMAIN,
+  projectId: process.env.NEXT_PUBLIC_PROJECT_ID,
+  storageBucket: process.env.NEXT_PUBLIC_STORAGE_BUCKET,
+  messagingSenderId: process.env.NEXT_PUBLIC_MESSAGING_SENDER_ID,
+  appId: process.env.NEXT_PUBLIC_APP_ID,
 };
 
 const app = initializeApp(firebaseConfig);
