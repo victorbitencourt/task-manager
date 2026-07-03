@@ -37,7 +37,7 @@ This project was developed during the "NextJS do zero ao avançado na prática" 
 - Interface componentization
 - Next.js Routes API
 
-##Firebase
+## Firebase
 
 This project uses Firebase for data storage and authentication.
 Firebase credentials are not included in the repository for security reasons.
